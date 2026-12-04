@@ -1,0 +1,10 @@
+---
+issues:
+  # Существующие баги, в которых оставлен комментарий
+  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2382"
+  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2381"
+  
+  # Найденные мною баги
+  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2383"
+  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2384"
+  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2385"
