@@ -1,10 +1,11 @@
 ---
 issues:
-  # Существующие баги, в которых оставлен комментарий
-  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2382"
-  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2381"
+  # cуществующие баги (комментарии)
+  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2382#issuecomment-7411261295"
+  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2381#issuecomment-7411434521"
   
-  # Найденные мною баги
+  # новые баги
   - url: "https://github.com/hexlet-codebattle/codebattle/issues/2383"
   - url: "https://github.com/hexlet-codebattle/codebattle/issues/2384"
   - url: "https://github.com/hexlet-codebattle/codebattle/issues/2385"
+  - url: "https://github.com/hexlet-codebattle/codebattle/issues/2389"
